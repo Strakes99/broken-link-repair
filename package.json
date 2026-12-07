@@ -1,0 +1,24 @@
+{
+  "name": "broken-link-repair",
+  "version": "0.1.0",
+  "description": "Broken Link Repair: repair unresolved links and manage note aliases in Obsidian.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit --skipLibCheck && node esbuild.config.mjs production",
+    "test": "node tests/run.mjs"
+  },
+  "author": "Strakes99",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.14.4",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Strakes99/broken-link-repair.git"
+  }
+}
