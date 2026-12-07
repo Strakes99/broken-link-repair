@@ -29,7 +29,7 @@ export interface LinkTarget {
 
 /** Separa `Axel#Sección` en ruta y sección. */
 export function splitLinktext(linktext: string): LinkTarget {
-  const clean = linktext.replace(/ /g, " ");
+  const clean = linktext.replace(/\u00a0/g, " ");
   const hash = clean.indexOf("#");
   if (hash < 0) return { path: clean.trim(), subpath: "" };
   return { path: clean.slice(0, hash).trim(), subpath: clean.slice(hash) };

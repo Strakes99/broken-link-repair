@@ -59,7 +59,7 @@ export class IgnoredModal extends Modal {
       }
     }
 
-    new Setting(contentEl).addButton((button) => button.setButtonText("Restore all").setWarning().onClick(() => {
+    new Setting(contentEl).addButton((button) => button.setButtonText("Restore all").setDestructive().onClick(() => {
       void this.plugin.restoreAll().then(() => this.changed());
     }));
   }
