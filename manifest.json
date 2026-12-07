@@ -1,7 +1,7 @@
 {
   "id": "broken-link-repair",
   "name": "Broken Link Repair",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "minAppVersion": "1.13.0",
   "description": "Find links to notes that do not exist and point all of them to the right note in one step. See every alias a note is linked with and add the missing ones to its aliases property.",
   "author": "Strakes99",
