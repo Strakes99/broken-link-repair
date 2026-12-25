@@ -1,6 +1,6 @@
 {
   "name": "broken-link-repair",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Broken Link Repair: repair unresolved links and manage note aliases in Obsidian.",
   "main": "main.js",
   "private": true,
